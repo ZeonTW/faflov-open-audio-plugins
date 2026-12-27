@@ -1,0 +1,892 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "files": [
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-1",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d870a6361468718c2da14dd4d8f545f7d0ad5e54ce46c37fee854b095365480b"
+        }
+      ],
+      "fileName": "./.github/ISSUE_TEMPLATE/bug_report.yml",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-2",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "06b1163af87b55a2fc5fffd670efa7701b0887302e00798061d01291bc1d5736"
+        }
+      ],
+      "fileName": "./.gitignore",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-3",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0b509a2785c855f2d41930433c2e8046fab38617403bd8f7b2467ef674c4928d"
+        }
+      ],
+      "fileName": "./BUILD_TEST.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-4",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8e82b9333c7657d0e48e813cb1217a97cbc87f1b768aa3df33ffb3f0320a9758"
+        }
+      ],
+      "fileName": "./CHANGELOG.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-5",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "dab1c0297b5441e6e326faa29de157a1ec615913707240767264b73a31800f08"
+        }
+      ],
+      "fileName": "./CONTRIBUTING.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-6",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "fd20ec58edac30d865b25b47bdc636ecfe66a856cc648d150e73d72f5b367468"
+        }
+      ],
+      "fileName": "./COPYRIGHT.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "OFL-1.1"
+      ],
+      "SPDXID": "SPDXRef-File-7",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b531fa124b96b89b9065e1a09e95a9a49e461d116c9b589a1bb1285c9aa9306f"
+        }
+      ],
+      "fileName": "./delay-vst3/Assets/Fonts/Caveat-Bold.ttf",
+      "licenseConcluded": "OFL-1.1"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-8",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f7919bce66e61da365854f43b0386c51749df9e954ccc9ff66cda0d6b23bdfc8"
+        }
+      ],
+      "fileName": "./delay-vst3/Assets/Fonts/FONTS.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "OFL-1.1"
+      ],
+      "SPDXID": "SPDXRef-File-9",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "67c7c224ef389e2d39ea6110dc626d6e6793761f9411eed17c77a73b7189cf11"
+        }
+      ],
+      "fileName": "./delay-vst3/Assets/Fonts/Inter-Bold.ttf",
+      "licenseConcluded": "OFL-1.1"
+    },
+    {
+      "licenseInfoInFiles": [
+        "OFL-1.1"
+      ],
+      "SPDXID": "SPDXRef-File-10",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "95b93162b619deee28335f309c6f825620ae012e151a4ff5151350cc9164c9da"
+        }
+      ],
+      "fileName": "./delay-vst3/Assets/Fonts/Inter-Regular.ttf",
+      "licenseConcluded": "OFL-1.1"
+    },
+    {
+      "licenseInfoInFiles": [
+        "OFL-1.1"
+      ],
+      "SPDXID": "SPDXRef-File-11",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
+        }
+      ],
+      "fileName": "./delay-vst3/Assets/Fonts/OFL-Caveat.txt",
+      "licenseConcluded": "OFL-1.1"
+    },
+    {
+      "licenseInfoInFiles": [
+        "OFL-1.1"
+      ],
+      "SPDXID": "SPDXRef-File-12",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+        }
+      ],
+      "fileName": "./delay-vst3/Assets/Fonts/OFL-Inter.txt",
+      "licenseConcluded": "OFL-1.1"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-13",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "eed89061f29a38e4c71461eaba982226de4872de06303f8c41a64eac59bf5898"
+        }
+      ],
+      "fileName": "./delay-vst3/CMakeLists.txt",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-14",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b1ac3bee59f6e56d8ac406a7907e65d2ed59919c7e04faddf4772f0d837c3148"
+        }
+      ],
+      "fileName": "./delay-vst3/README.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-15",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7f073c436fb10826734c3f011aca1ca4e416203825915a7e7048c88402517f85"
+        }
+      ],
+      "fileName": "./delay-vst3/Source/OverflowFonts.cpp",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-16",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8b273f7ac73023eba4bb17b2deb4a3e8e3a618587a3542bb2c6432cf7cb74d01"
+        }
+      ],
+      "fileName": "./delay-vst3/Source/OverflowFonts.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-17",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1c23e1d84c9d2eb65df2a613770ff0467bbc76b021302b880b0d3af035019719"
+        }
+      ],
+      "fileName": "./delay-vst3/Source/PluginEditor.cpp",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-18",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2ac808582850ee4d4d046b04b67461c57b15ec6894239bb2c575c21864d7b5c2"
+        }
+      ],
+      "fileName": "./delay-vst3/Source/PluginEditor.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-19",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "278fc5aee94d5788ada01571e48efa852cbe298485db0923013cf0cad9af9fca"
+        }
+      ],
+      "fileName": "./delay-vst3/Source/PluginProcessor.cpp",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-20",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2b2f366e06fc4947391b8c5778a955c45c374b75d9b084d5c76ca9b87281cc98"
+        }
+      ],
+      "fileName": "./delay-vst3/Source/PluginProcessor.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-21",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ab6dd61332d5018f19def9818dee4c96703430c40b1b26b86ba38d77b52f6725"
+        }
+      ],
+      "fileName": "./delay-vst3/tests/TestMain.cpp",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-22",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee"
+        }
+      ],
+      "fileName": "./LICENSE",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "MIT"
+      ],
+      "SPDXID": "SPDXRef-File-23",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d6115b263faa1cdf8c7372d70889c833dde1cec95252e7ee93e4f7d599ec96ca"
+        }
+      ],
+      "fileName": "./licenses/VST3-SDK-MIT.txt",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-24",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "562d10d451c447a9118424f1ccc1f9292bb77bffe3517f2d3bd5b356d60305d4"
+        }
+      ],
+      "fileName": "./README.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-25",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8bcd928fcb4e1a76c6bfb2e59de8d58375d47c25c1e6c1a6c0f7fab2fbb8241e"
+        }
+      ],
+      "fileName": "./ROADMAP.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-26",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c72ceebcf02ed130e9dd37be82ead706597d4a1c27537e7d551bbfb28ee4787c"
+        }
+      ],
+      "fileName": "./SECURITY.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-27",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "22c42101c86f7876ca5d10b154b2efd19cc584ada1d71552e3a0acab5a5c9043"
+        }
+      ],
+      "fileName": "./shared/FaflovButton.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-28",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a313e29f7f0366270dbac357ba4e901c1a23a64a9729e78a609fb2405646861b"
+        }
+      ],
+      "fileName": "./shared/FaflovHeaderLockup.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-29",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "14df0f1dfeed0a5a38db3d90fea60bdbac4e20a11aeeda7f25a946e4ca5413fd"
+        }
+      ],
+      "fileName": "./shared/FaflovHoverNote.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-30",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "14c3a6ec3d0a9cf0b3cd04c2944050c80ecc5c53f56c7ea5b9a05421a6bd525e"
+        }
+      ],
+      "fileName": "./shared/FaflovLogoMark.png",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-31",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "58726f3e344b6c549c30f79b2160ca035475e1e31b6c9f8168f0922568560b46"
+        }
+      ],
+      "fileName": "./shared/FaflovMotion.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-32",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "826122f199b0c0aca4ad195e5e9917d650b956dd4429ac514e207f006d638220"
+        }
+      ],
+      "fileName": "./shared/FaflovPsalmEasterEgg.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-33",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d7e3789f4cf6a93276f5dc5c912b68d09119fd94e7ba0b1938f9c95a4538fdf5"
+        }
+      ],
+      "fileName": "./shared/FaflovSanitize.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-34",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "05294bc7665a490c5ba402aea78670959e1e2d6e1bb5fda031fc9e1c86384087"
+        }
+      ],
+      "fileName": "./shared/FaflovSmoothOpen.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-35",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bf8640dbb5d37d1808fab7ad46cc950dbbb14798aef167bb33755c30aec59c3e"
+        }
+      ],
+      "fileName": "./shared/FaflovSpacing.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-36",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e5a32b7fe814ef4cef9f3c39bea5c28d2a6ef2cc95de37bd86170599421d16a1"
+        }
+      ],
+      "fileName": "./shared/FaflovThemedKnob.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-37",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "cc6ed9e3702dff6201aad849832b6a3733521cf15821199ec39fe42fb4a78dda"
+        }
+      ],
+      "fileName": "./shared/FaflovType.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-38",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0531c5cbe9f1e59c3d48b3f5cdaac65102279c9bae0c3d678de6ea88da8d7f11"
+        }
+      ],
+      "fileName": "./shared/FaflovWheelSlider.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-39",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6312307e1fcf0155e7374ce10813c6903e22eb09e0f69e4086cd07dbe7c6f7a1"
+        }
+      ],
+      "fileName": "./shared/FaflovWindowFrame.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-40",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3bd973e9724ef7732481eedf4c037bc4375b15dda477bd9b98e7427e3baf03cf"
+        }
+      ],
+      "fileName": "./shared/FaflovWindowSize.h",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "licenseInfoInFiles": [
+        "AGPL-3.0-only"
+      ],
+      "SPDXID": "SPDXRef-File-41",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "617c5b9d09893c3cc32b6cfe7be851141efd97f227c6d801167b1b997ba6d703"
+        }
+      ],
+      "fileName": "./THIRD_PARTY_NOTICES.md",
+      "licenseConcluded": "AGPL-3.0-only"
+    }
+  ],
+  "dataLicense": "CC0-1.0",
+  "name": "Faflov Delay public source candidate SBOM",
+  "creationInfo": {
+    "creators": [
+      "Tool: PowerShell local source inventory"
+    ],
+    "created": "2026-12-27T11:18:31Z"
+  },
+  "spdxVersion": "SPDX-2.3",
+  "packages": [
+    {
+      "filesAnalyzed": true,
+      "SPDXID": "SPDXRef-Package-FaflovDelay",
+      "copyrightText": "Copyright (C) 2026 ZeonTW and Faflov contributors",
+      "name": "Faflov Delay source",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "filesAnalyzed": false,
+      "SPDXID": "SPDXRef-Package-JUCE",
+      "copyrightText": "NOASSERTION",
+      "name": "JUCE",
+      "downloadLocation": "https://github.com/juce-framework/JUCE",
+      "versionInfo": "8.0.14",
+      "licenseConcluded": "AGPL-3.0-only"
+    },
+    {
+      "filesAnalyzed": false,
+      "SPDXID": "SPDXRef-Package-VST3SDK",
+      "copyrightText": "NOASSERTION",
+      "name": "VST3 SDK via JUCE",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "filesAnalyzed": false,
+      "SPDXID": "SPDXRef-Package-Fonts",
+      "copyrightText": "NOASSERTION",
+      "name": "Caveat and Inter embedded fonts",
+      "downloadLocation": "NOASSERTION",
+      "licenseConcluded": "OFL-1.1"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-FaflovDelay",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-1",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-2",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-3",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-4",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-5",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-6",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-7",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-8",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-9",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-10",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-11",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-12",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-13",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-14",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-15",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-16",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-17",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-18",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-19",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-20",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-21",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-22",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-23",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-24",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-25",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-26",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-27",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-28",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-29",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-30",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-31",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-32",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-33",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-34",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-35",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-36",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-37",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-38",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-39",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-40",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-41",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-JUCE",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-VST3SDK",
+      "spdxElementId": "SPDXRef-Package-JUCE"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Fonts",
+      "spdxElementId": "SPDXRef-Package-FaflovDelay"
+    }
+  ],
+  "documentNamespace": "https://github.com/ZeonTW/faflov-open-audio-plugins/spdx/01a2b739-3ba4-7be3-80f6-a28a0613a4ac"
+}
